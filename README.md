@@ -157,7 +157,7 @@ Changes History:
 		fix lang locale encoding bug (clipboard text copy from messages list).
 		fix old bug - "Sometime, program may send empty message, it`s ping, which displayed in message window against log window"
 		Add uniq filesession id and check it for pass crossection bad packets from possible different users in future.
-        Updade security / Fix loose winXP compatibility
+        Update security / Fix loose winXP compatibility
         fix old bug - loose control on click to message history area when starts, bug
 		
 
