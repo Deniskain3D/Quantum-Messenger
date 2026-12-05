@@ -211,6 +211,7 @@ install python 3.x if you not have
 Ensure that UDP ports 443 and 4443 (defaults) or you custom (see down) are open on the server.
 
 The server must have a direct (public) IP if it`s located on the internet.
+
 This address and server ports must be writen in client's side **(qset.ini)** configuration file.
 
 For permanent server runwork, modify at you own and place 'msgserver.service' template file
@@ -221,17 +222,22 @@ systemctl enable msgsrv
 systemctl start msgsrv
 
 The service file is also included (attached in the package); other paths can be configured there as well.
-Ensure the server file has execute permissions: chmod 755.
+Ensure the server *msgsrv* file has execute permissions: chmod 755.
+
 Upon startup, the server creates two MySQL-format databases in serverfile folder.
 These can be deleted if necessary, after which the server should be restarted.
+
 The server also enables deferred message delivery by storing crypted messages in the database until they are sent.
 
 You can use additional custom server commandline arguments:
 -pm (portmessage) -pf (port for fileExchange)
 
-Example: srvmsg -pm 443 -pf 4443
+*Example:* srvmsg -pm 443 -pf 4443
 
-Edit msgserver.service with this syntax for freeze you port choise
-Notice: if you change default ports configuration, Don`t forget to change parameters in clients .ini files
+Edit msgserver.service with this syntax for freeze you port choise.
+
+*Notice:*
+
+if you change default ports configuration, Don`t forget to change parameters in clients side *.ini files.
 
 
