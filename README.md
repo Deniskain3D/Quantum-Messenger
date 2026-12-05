@@ -232,7 +232,7 @@ The server also enables deferred message delivery by storing crypted messages in
 You can use additional custom server commandline arguments:
 -pm (portmessage) -pf (port for fileExchange)
 
-*Example:* srvmsg -pm 443 -pf 4443
+*Example:* msgsrv -pm 443 -pf 4443
 
 Edit msgserver.service with this syntax for freeze you port choise.
 
