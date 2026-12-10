@@ -210,9 +210,9 @@ install python 3.x if you not have
 
 Ensure that **UDP ports 443 and 4443** (defaults) or you custom (see down) are open on the server.
 
-The server must have a direct (public) IP if it`s located on the internet.
+The 'server' (msgsrv), must have a direct (**public**) IP if you plan to connect trough WAN (internet).
 
-This address and server ports must be writen in client's side **(qset.ini)** configuration file.
+Server address and server ports must be writen in client's side **(qset.ini)** configuration file.
 
 For permanent server runwork, modify at you own and place 'msgserver.service' template file
 to '/usr/lib/systemd/system/' and install it using the commands:
