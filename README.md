@@ -214,6 +214,8 @@ The 'server' (msgsrv), must have a direct (**public**) IP if you plan to connect
 
 Server address and server ports must be writen in client's side **(qset.ini)** configuration file.
 
+*(Alternate you can make p2p direct connection without server use, if you make you client connection with other client which have public ip but it no will works in reverse connection initial variant)* 
+
 For permanent server runwork, modify at you own and place 'msgserver.service' template file
 to '/usr/lib/systemd/system/' and install it using the commands:
 
