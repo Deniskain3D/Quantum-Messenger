@@ -197,8 +197,8 @@ Installing a coordination server for work outside the local network
 (The server was tested on CentOS 7):
 
 First faster variant just set chmod 755 and run msgsrv file in terminal, this is good for fast
-testing and view debug info in console. (At same, don`t forget to set open outbond client udp
-port and incoming udp 4443 in firewall)
+testing and view debug info in console. (At same, don`t forget to set open outbond client **UDP**
+ports and incoming udp 443 and 4443 in firewall)
 
 To complete install, place the msgsrv file in the folder '/opt/msgsrv/'
 
@@ -208,7 +208,7 @@ install python 3.x if you not have
 
 (for centOS: sudo yum install python3)
 
-Ensure that UDP ports 443 and 4443 (defaults) or you custom (see down) are open on the server.
+Ensure that **UDP ports 443 and 4443** (defaults) or you custom (see down) are open on the server.
 
 The server must have a direct (public) IP if it`s located on the internet.
 
